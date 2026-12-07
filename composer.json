@@ -1,0 +1,29 @@
+{
+    "name": "art-construction/swiss-uid",
+    "description": "Validate and format Swiss business identification numbers (UID / IDE, CHE-123.456.788) with the modulo 11 check digit. No dependencies.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["swiss", "switzerland", "uid", "ide", "che", "vat", "mwst", "tva", "validation", "modulo11"],
+    "homepage": "https://art-construction.ch/outils/",
+    "authors": [
+        {
+            "name": "Art Construction",
+            "homepage": "https://art-construction.ch/"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/boop-jeef/swiss-uid/issues",
+        "source": "https://github.com/boop-jeef/swiss-uid"
+    },
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "ArtConstruction\\SwissUid\\": "src/"
+        }
+    },
+    "scripts": {
+        "test": "@php tests/run.php"
+    }
+}
