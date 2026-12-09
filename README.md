@@ -6,10 +6,7 @@ Published by [Art Construction](https://art-construction.ch/), a Swiss software 
 
 ## Install
 
-From GitHub:
-
 ```
-composer config repositories.swiss-uid vcs https://github.com/boop-jeef/swiss-uid
 composer require art-construction/swiss-uid
 ```
 
